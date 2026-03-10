@@ -1,0 +1,14 @@
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/bin/Debug/net8.0/SmartTaskManager
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/bin/Debug/net8.0/SmartTaskManager.deps.json
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/bin/Debug/net8.0/SmartTaskManager.runtimeconfig.json
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/bin/Debug/net8.0/SmartTaskManager.dll
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/bin/Debug/net8.0/SmartTaskManager.pdb
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/SmartTaskManager.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/SmartTaskManager.AssemblyInfoInputs.cache
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/SmartTaskManager.AssemblyInfo.cs
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/SmartTaskManager.csproj.CoreCompileInputs.cache
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/SmartTaskManager.dll
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/refint/SmartTaskManager.dll
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/SmartTaskManager.pdb
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/SmartTaskManager.genruntimeconfig.cache
+/Users/elifberraakdogan/Downloads/OurFirstProject/OurFirstProject/bin/Debug/net7.0/C# Project/SmartTaskManager/obj/Debug/net8.0/ref/SmartTaskManager.dll
